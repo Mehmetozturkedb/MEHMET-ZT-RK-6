@@ -23,20 +23,6 @@ MANIFEST_URLS = [
 ]
 
 # ============================================================
-# FİLTRE KURALLARI
-# ============================================================
-ANIME_KEYWORDS = [
-    "anime", "manga", "tranime", "animecix", "animepahe", "animekai",
-    "anisalt", "cizgi", "cizgimax", "cizgifilm", "animasyon"
-]
-HINDI_KEYWORDS = ["hindi", "bollywood", "hint"]
-TR_KEYWORDS = [
-    "türk", "turk", "turkce", "türkçe", "tr dublaj", "tr altyazi",
-    "tr sub", "dublaj", "altyazı", "altyazi", "yerli"
-]
-NON_TR_LANG_PREFIXES = ("hi", "fr", "de", "es", "pt", "ru", "ar", "ja", "ko", "zh")
-
-# ============================================================
 # YARDIMCI FONKSİYONLAR
 # ============================================================
 def download_text(url, timeout=30):
@@ -57,54 +43,6 @@ def download_json(url, timeout=30):
     except Exception as e:
         print(f"[WARN] json parse failed: {url} -> {e}", file=sys.stderr)
         return None
-
-def text_of(scraper):
-    parts = []
-    for k in ("name", "title", "description", "id", "author"):
-        v = scraper.get(k)
-        if isinstance(v, str):
-            parts.append(v)
-    return " ".join(parts).lower()
-
-def get_languages(scraper):
-    for k in ("contentLanguage", "contentLanguages", "languages", "language", "langs", "lang"):
-        v = scraper.get(k)
-        if isinstance(v, str):
-            return [v.lower()]
-        if isinstance(v, list):
-            return [str(x).lower() for x in v if x]
-    return []
-
-def is_anime(scraper):
-    return any(kw in text_of(scraper) for kw in ANIME_KEYWORDS)
-
-def is_hindi_only(scraper):
-    langs = get_languages(scraper)
-    if langs and all(l.startswith("hi") for l in langs):
-        return True
-    t = text_of(scraper)
-    has_hi = any(kw in t for kw in HINDI_KEYWORDS)
-    has_tr = any(kw in t for kw in TR_KEYWORDS) or any(l.startswith("tr") for l in langs)
-    return has_hi and not has_tr
-
-def is_non_turkish(scraper):
-    langs = get_languages(scraper)
-    t = text_of(scraper)
-    has_tr = any(kw in t for kw in TR_KEYWORDS) or any(l.startswith("tr") for l in langs)
-    if has_tr:
-        return False
-    if langs and all(any(l.startswith(p) for p in NON_TR_LANG_PREFIXES) for l in langs):
-        return True
-    return False
-
-def should_keep(scraper):
-    if is_anime(scraper):
-        return False
-    if is_hindi_only(scraper):
-        return False
-    if is_non_turkish(scraper):
-        return False
-    return True
 
 def fix_urls(scraper, base_url):
     for key in ("url", "scriptUrl", "script_url", "file", "filename", "source"):
@@ -168,11 +106,11 @@ def build_manifest():
                 fix_urls(s, url)
                 collected.append(s)
 
-    filtered = [s for s in collected if should_keep(s)]
-    print(f"[INFO] {len(collected)} toplam -> {len(filtered)} filtre sonrası")
+    print(f"[INFO] toplam {len(collected)} sağlayıcı toplandı")
 
+    # Deduplication: aynı id veya aynı isim -> en yüksek version tutulur
     best_by_key = {}
-    for s in filtered:
+    for s in collected:
         name = s.get("name") or s.get("title") or "scraper"
         sid = s.get("id") or slug(name)
         key = turkish_lower(sid)
@@ -185,6 +123,7 @@ def build_manifest():
 
     final_scrapers = [s for (_, s) in best_by_key.values()]
 
+    # Benzersiz isim ve id garantisi
     used_names, used_ids = set(), set()
     for s in final_scrapers:
         name = s.get("name") or s.get("title") or "scraper"
@@ -205,13 +144,14 @@ def build_manifest():
         s["id"] = sid
         s.pop("_src", None)
 
+    # Alfabetik sıralama (Türkçe karakter duyarlı)
     final_scrapers.sort(key=lambda x: turkish_sort_key(x.get("name", "")))
 
     return {
         "name": "MEHMET ÖZTÜRK 6",
         "version": "1.0.0",
         "author": "Mehmetozturkedb",
-        "description": "Türkçe film, dizi, eski dizi arşivleri, TRT arşivi, canlı TV ve canlı spor kanalları. Anime ve Türkçe olmayan içerikler hariç.",
+        "description": "Türkçe film/dizi sağlayıcıları birleştirilmiş Nuvio deposu.",
         "scrapers": final_scrapers,
     }
 
