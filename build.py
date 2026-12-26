@@ -108,12 +108,13 @@ def build_manifest():
 
     print(f"[INFO] toplam {len(collected)} sağlayıcı toplandı")
 
-    # Deduplication: aynı id veya aynı isim -> en yüksek version tutulur
+    # Deduplication: aynı id VE aynı isim -> en yüksek version tutulur.
+    # Farklı isimdeki sağlayıcılar birbirini silmez.
     best_by_key = {}
     for s in collected:
         name = s.get("name") or s.get("title") or "scraper"
         sid = s.get("id") or slug(name)
-        key = turkish_lower(sid)
+        key = turkish_lower(sid) + "||" + turkish_lower(name)
         ver = parse_version(s.get("version"))
         prev = best_by_key.get(key)
         if prev is None or ver > prev[0]:
@@ -123,7 +124,7 @@ def build_manifest():
 
     final_scrapers = [s for (_, s) in best_by_key.values()]
 
-    # Benzersiz isim ve id garantisi
+    # Benzersiz isim ve id garantisi + tüm sağlayıcıları aktif yap
     used_names, used_ids = set(), set()
     for s in final_scrapers:
         name = s.get("name") or s.get("title") or "scraper"
@@ -142,6 +143,7 @@ def build_manifest():
         used_ids.add(sid)
         s["name"] = name
         s["id"] = sid
+        s["enabled"] = True
         s.pop("_src", None)
 
     # Alfabetik sıralama (Türkçe karakter duyarlı)
