@@ -22,9 +22,6 @@ MANIFEST_URLS = [
     "https://raw.githubusercontent.com/v1rtech/v1rtvbox/master/Nuvio/addons/manifest.json",
 ]
 
-# BigBull'dan gelen sağlayıcılar deduplication'dan muaf tutulur (öncelikli)
-PRIORITY_HOST = "bigbullapp.com"
-
 # ============================================================
 # YARDIMCI FONKSİYONLAR
 # ============================================================
@@ -55,12 +52,6 @@ def fix_urls(scraper, base_url):
                 scraper[key] = urljoin(base_url, v)
     return scraper
 
-def parse_version(v):
-    if not isinstance(v, str):
-        return (0,)
-    nums = re.findall(r"\d+", v)
-    return tuple(int(n) for n in nums) if nums else (0,)
-
 def turkish_lower(s):
     return s.replace("İ", "i").replace("I", "ı").lower()
 
@@ -80,6 +71,7 @@ def slug(s):
 def build_manifest():
     collected = []
     seen_manifest_urls = set()
+    source_counts = {}
 
     for url in MANIFEST_URLS:
         if url in seen_manifest_urls:
@@ -88,6 +80,7 @@ def build_manifest():
         print(f"[INFO] fetching {url}")
         m = download_json(url)
         if not m:
+            source_counts[url] = 0
             continue
 
         scrapers = (
@@ -95,9 +88,11 @@ def build_manifest():
             m.get("plugins") or m.get("sources") or m.get("scraper") or []
         )
         if not isinstance(scrapers, list):
+            source_counts[url] = 0
             continue
 
-        is_priority = PRIORITY_HOST in url
+        source_counts[url] = len(scrapers)
+        print(f"[INFO] {url} -> {len(scrapers)} sağlayıcı")
 
         try:
             repo_tag = slug(url.split("/")[2])
@@ -108,59 +103,41 @@ def build_manifest():
             if isinstance(s, dict):
                 s = dict(s)
                 s["_src"] = repo_tag
-                s["_priority"] = is_priority
                 fix_urls(s, url)
                 collected.append(s)
 
     print(f"[INFO] toplam {len(collected)} sağlayıcı toplandı")
 
-    # Deduplication: aynı id VE aynı isim -> en yüksek version tutulur.
-    # BigBull (öncelikli) sağlayıcılar her zaman korunur.
-    best_by_key = {}
+    # Deduplication YOK: her depodan gelen tüm sağlayıcılar korunur.
+    # Sadece isim ve id çakışmaları benzersiz hale getirilir.
+    used_names, used_ids = set(), set()
+    final_scrapers = []
+
     for s in collected:
         name = s.get("name") or s.get("title") or "scraper"
         sid = s.get("id") or slug(name)
-        key = turkish_lower(sid) + "||" + turkish_lower(name)
-        ver = parse_version(s.get("version"))
-        prev = best_by_key.get(key)
 
-        if prev is None:
-            best_by_key[key] = (ver, s)
-        else:
-            prev_ver, prev_s = prev
-            # Öncelikli (BigBull) her zaman kazanır
-            if s.get("_priority") and not prev_s.get("_priority"):
-                best_by_key[key] = (ver, s)
-            elif prev_s.get("_priority") and not s.get("_priority"):
-                print(f"[SKIP] eski sürüm (öncelikli korunuyor): {name} v{s.get('version')}")
-            elif ver > prev_ver:
-                best_by_key[key] = (ver, s)
-            else:
-                print(f"[SKIP] eski sürüm: {name} v{s.get('version')} (mevcut v{prev_s.get('version')})")
-
-    final_scrapers = [s for (_, s) in best_by_key.values()]
-
-    used_names, used_ids = set(), set()
-    for s in final_scrapers:
-        name = s.get("name") or s.get("title") or "scraper"
-        sid = s.get("id") or slug(name)
+        # İsim çakışması varsa kaynak etiketiyle ayır
         if name in used_names:
             i = 2
             while f"{name} [{i}]" in used_names:
                 i += 1
             name = f"{name} [{i}]"
         used_names.add(name)
+
+        # ID çakışması varsa alt çizgi ile ayır
         if sid in used_ids:
             i = 2
             while f"{sid}_{i}" in used_ids:
                 i += 1
             sid = f"{sid}_{i}"
         used_ids.add(sid)
+
         s["name"] = name
         s["id"] = sid
         s["enabled"] = True
         s.pop("_src", None)
-        s.pop("_priority", None)
+        final_scrapers.append(s)
 
     final_scrapers.sort(key=lambda x: turkish_sort_key(x.get("name", "")))
 
@@ -170,14 +147,17 @@ def build_manifest():
         "author": "Mehmetozturkedb",
         "description": "Türkçe film/dizi sağlayıcıları birleştirilmiş Nuvio deposu.",
         "scrapers": final_scrapers,
-    }
+    }, source_counts
 
 if __name__ == "__main__":
     try:
-        m = build_manifest()
+        m, counts = build_manifest()
         with open("manifest.json", "w", encoding="utf-8") as f:
             json.dump(m, f, ensure_ascii=False, indent=2)
         print(f"[OK] manifest.json yazıldı: {len(m['scrapers'])} sağlayıcı")
+        print("[SUMMARY] Kaynak başına sağlayıcı sayısı:")
+        for url, c in counts.items():
+            print(f"  {c:4d}  {url}")
     except Exception as e:
         print(f"[ERROR] {e}", file=sys.stderr)
         sys.exit(1)
