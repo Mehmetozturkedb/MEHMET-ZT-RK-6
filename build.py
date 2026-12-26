@@ -22,6 +22,9 @@ MANIFEST_URLS = [
     "https://raw.githubusercontent.com/v1rtech/v1rtvbox/master/Nuvio/addons/manifest.json",
 ]
 
+# BigBull'dan gelen sağlayıcılar deduplication'dan muaf tutulur (öncelikli)
+PRIORITY_HOST = "bigbullapp.com"
+
 # ============================================================
 # YARDIMCI FONKSİYONLAR
 # ============================================================
@@ -94,6 +97,8 @@ def build_manifest():
         if not isinstance(scrapers, list):
             continue
 
+        is_priority = PRIORITY_HOST in url
+
         try:
             repo_tag = slug(url.split("/")[2])
         except Exception:
@@ -103,13 +108,14 @@ def build_manifest():
             if isinstance(s, dict):
                 s = dict(s)
                 s["_src"] = repo_tag
+                s["_priority"] = is_priority
                 fix_urls(s, url)
                 collected.append(s)
 
     print(f"[INFO] toplam {len(collected)} sağlayıcı toplandı")
 
     # Deduplication: aynı id VE aynı isim -> en yüksek version tutulur.
-    # Farklı isimdeki sağlayıcılar birbirini silmez.
+    # BigBull (öncelikli) sağlayıcılar her zaman korunur.
     best_by_key = {}
     for s in collected:
         name = s.get("name") or s.get("title") or "scraper"
@@ -117,14 +123,23 @@ def build_manifest():
         key = turkish_lower(sid) + "||" + turkish_lower(name)
         ver = parse_version(s.get("version"))
         prev = best_by_key.get(key)
-        if prev is None or ver > prev[0]:
+
+        if prev is None:
             best_by_key[key] = (ver, s)
         else:
-            print(f"[SKIP] eski sürüm: {name} v{s.get('version')} (mevcut v{prev[1].get('version')})")
+            prev_ver, prev_s = prev
+            # Öncelikli (BigBull) her zaman kazanır
+            if s.get("_priority") and not prev_s.get("_priority"):
+                best_by_key[key] = (ver, s)
+            elif prev_s.get("_priority") and not s.get("_priority"):
+                print(f"[SKIP] eski sürüm (öncelikli korunuyor): {name} v{s.get('version')}")
+            elif ver > prev_ver:
+                best_by_key[key] = (ver, s)
+            else:
+                print(f"[SKIP] eski sürüm: {name} v{s.get('version')} (mevcut v{prev_s.get('version')})")
 
     final_scrapers = [s for (_, s) in best_by_key.values()]
 
-    # Benzersiz isim ve id garantisi + tüm sağlayıcıları aktif yap
     used_names, used_ids = set(), set()
     for s in final_scrapers:
         name = s.get("name") or s.get("title") or "scraper"
@@ -145,8 +160,8 @@ def build_manifest():
         s["id"] = sid
         s["enabled"] = True
         s.pop("_src", None)
+        s.pop("_priority", None)
 
-    # Alfabetik sıralama (Türkçe karakter duyarlı)
     final_scrapers.sort(key=lambda x: turkish_sort_key(x.get("name", "")))
 
     return {
