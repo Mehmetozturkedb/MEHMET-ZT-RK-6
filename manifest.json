@@ -2,7 +2,7 @@
   "name": "MEHMET ÖZTÜRK 6",
   "version": "1.0.0",
   "author": "Mehmetozturkedb",
-  "description": "Türkçe film, dizi, eski dizi arşivleri, TRT arşivi, canlı TV ve canlı spor kanalları. Anime ve Türkçe olmayan içerikler hariç.",
+  "description": "Türkçe film/dizi sağlayıcıları birleştirilmiş Nuvio deposu.",
   "scrapers": [
     {
       "id": "altiyuzaltmisaltifilm",
@@ -22,6 +22,420 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "aniarsiv",
+      "name": "AniArsiv",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.32",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/aniarsiv.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anihq",
+      "name": "AniHQ",
+      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/anihq.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anikage",
+      "name": "AniKage",
+      "description": "İngilizce altyazılı ve dublajlı anime arşivi (HLS).",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/anikage.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anikare",
+      "name": "AniKare",
+      "description": "Türkçe altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/anikare.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animecix",
+      "name": "AnimeciX",
+      "description": "AnimeciX (animecix.tv) ve TauVideo üzerinden Türkçe altyazılı anime dizi ve filmleri (1080p MP4).",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/animecix.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animecix.tv&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animecix",
+          "name": "AnimeciX — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animeler",
+      "name": "Animeler",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.30",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/animeler.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animeprax",
+      "name": "AnimePraX",
+      "description": "AnimePraX (animeprax.com) Sibnet, OK.ru, Dailymotion ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/animeprax.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animeprax.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animeprax",
+          "name": "AnimePraX — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animetr",
+      "name": "AnimeTR",
+      "description": "Türkçe altyazılı anime ve donghua arşivi.",
+      "version": "1.0.30",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/animetr.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anime9",
+      "name": "Anime9",
+      "description": "Türkçe altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/anime9.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "description": "Türkçe altyazılı Japon animeleri",
+      "version": "1.0.17",
+      "author": "onrcvndev",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/onrcvndev/nuvio-plugin-tr/main/providers/animexe.js",
+      "enabled": true,
+      "logo": "",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "animom",
+      "name": "AniMOM",
+      "description": "AniMOM (animom.org) HDPlayer, Sibnet, YourUpload ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/animom.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_animom",
+          "name": "AniMOM — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anizium",
+      "name": "Anizium",
+      "description": "Anizium (anizium.co) 4K & 1080p Türkçe Dublaj/Altyazılı anime akışları ve WebVTT altyazıları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/anizium.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/anizium.png",
+      "contentLanguage": [
+        "tr",
+        "ja"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_anizium",
+          "name": "Anizium — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream",
+        "subtitles"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anizm",
+      "name": "Anizm",
+      "description": "Anizm (anizm.net) V3 AnizmPlayer, OK.ru ve Sibnet Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/anizm.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "logo": "https://cdn.anizm.net/images/logo_128x128.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_anizm",
+          "name": "Anizm — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anizume",
+      "name": "Anizume",
+      "description": "Türkçe altyazılı anime ve anime filmleri arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/anizume.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "anthology_plus",
+      "name": "Anthology+",
+      "description": "TMDB kimliğiyle tam eşleşen birleşik Film, Dizi ve Anime akış motoru (Vixolity, HDFilmDelisi, SinemaCX, AnimeciX, SeiCode, SonAnime).",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/anthology_plus.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "contentLanguage": [
+        "tr",
+        "en",
+        "ja"
+      ],
+      "supportsExternalPlayer": true
     },
     {
       "id": "anthology_tv",
@@ -129,6 +543,47 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "asyaanimeleri",
+      "name": "AsyaAnimeleri",
+      "description": "AsyaAnimeleri (asyaanimeleri.top) Sibnet, OK.ru, Mail.ru, Rumble ve VidMoly Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/asyaanimeleri.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_asyaanimeleri",
+          "name": "AsyaAnimeleri — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
     },
     {
       "id": "asyadizi",
@@ -459,6 +914,65 @@
       ]
     },
     {
+      "id": "cizgimax",
+      "name": "Cizgimax",
+      "description": "Türkçe çizgi film, anime ve dizi arşivi.",
+      "version": "1.0.36",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/cizgimax.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "cizgisite",
+      "name": "CizgiSite",
+      "description": "Türkçe çizgi film ve çizgi dizi arşivi.",
+      "version": "1.0.30",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/cizgisite.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "cizgivedizi",
+      "name": "ÇizgiVeDizi",
+      "description": "Türkçe çizgi film, animasyon dizi ve filmler. cizgivedizi.com üzerinden Sibnet/MailRu/MP4Upload stream sağlar.",
+      "version": "1.1.0",
+      "author": "Wekmed",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Wekmed/nuvio/refs/heads/main/providers/cizgivedizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgivedizi.com&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "limited": false,
+      "disabledPlatforms": []
+    },
+    {
       "id": "ddizi",
       "name": "DDizi",
       "description": "DDizi (ddizi.tel) yerli dizi arşivi; Ciner/Yandex CDN, Dailymotion ve YouTube resmi bölüm akışları.",
@@ -502,21 +1016,65 @@
     {
       "id": "ddizibox",
       "name": "DDiziBox",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.33",
-      "author": "bigbull",
+      "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
+      "version": "1.8.45",
+      "author": "falsisdev",
       "supportedTypes": [
+        "movie",
         "tv",
-        "movie"
+        "series"
       ],
-      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/ddizibox.js",
+      "filename": "https://falsisdev.github.io/anthology/providers/ddizibox.js",
       "enabled": true,
       "formats": [
+        "hls",
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "logo": "https://ddizibox.click/apple-touch-icon.png",
       "contentLanguage": [
-        "tr"
+        "tr",
+        "en"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true,
+      "catalogs": [
+        {
+          "type": "movie",
+          "id": "anthology_ddizibox_filmler",
+          "name": "DDiziBox — Filmler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "type": "series",
+          "id": "anthology_ddizibox_diziler",
+          "name": "DDiziBox — Diziler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        },
+        {
+          "type": "series",
+          "id": "anthology_ddizibox_animeler",
+          "name": "DDiziBox — Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": true
+            }
+          ]
+        }
       ]
     },
     {
@@ -653,23 +1211,27 @@
     },
     {
       "id": "dizibal",
-      "name": "DiziBal",
-      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.44",
-      "author": "bigbull",
+      "name": "Dizibal",
+      "description": "Türkçe dublaj/altyazılı film, dizi ve anime kaynağı — dizibal.org",
+      "version": "1.4.0",
+      "author": "turkish-nuvio",
       "supportedTypes": [
-        "tv",
-        "movie"
+        "movie",
+        "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizibal.js",
+      "filename": "https://raw.githubusercontent.com/fmustafayaman/turkish-nuvio/main/providers/dizibal.js",
       "enabled": true,
+      "hasSettings": true,
+      "logo": "https://dizibal.org/favicon.ico",
+      "contentLanguage": [
+        "tr"
+      ],
       "formats": [
         "m3u8"
       ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     },
     {
       "id": "dizibol",
@@ -766,6 +1328,26 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dizicehennemi",
+      "name": "DiziCehennemi",
+      "description": "Türkçe film, dizi ve anime arşivi.",
+      "version": "1.0.35",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizicehennemi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1360,6 +1942,36 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "diziwatch",
+      "name": "DiziWatch",
+      "description": "DiziWatch (diziwatch.org) yabancı dizi ve anime arşivi; AnizmPlayer 1080p HLS, Ok.ru MP4 ve Sibnet akışları.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/diziwatch.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dmax",
       "name": "DMAX",
       "description": "DMAX belgesel ve program arşivi.",
@@ -1438,6 +2050,27 @@
       "formats": [
         "mp4",
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "dramahq",
+      "name": "DramaHQ",
+      "description": "Asya dizileri, anime ve film arşivi (doğrudan HLS/MP4, Türkçe altyazı destekli).",
+      "version": "1.0.5",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dramahq.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -1654,6 +2287,26 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "filmizlech",
+      "name": "FilmizleCH",
+      "description": "Türkçe film, dizi ve anime arşivi.",
+      "version": "1.0.14",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizlech.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -2375,6 +3028,27 @@
       ]
     },
     {
+      "id": "itasha",
+      "name": "Itasha",
+      "description": "İngilizce altyazılı ve dublajlı anime arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/itasha.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "izlefilm",
       "name": "IzleFilm",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
@@ -2477,6 +3151,27 @@
       "contentLanguage": [
         "en",
         "hi"
+      ]
+    },
+    {
+      "id": "kaizoku",
+      "name": "Kaizoku",
+      "description": "Anime, film ve TV dizileri; HLS akış arşivi.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/kaizoku.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
       ]
     },
     {
@@ -2595,6 +3290,25 @@
       "formats": [
         "m3u8",
         "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "kototv",
+      "name": "KotoTV",
+      "description": "İngilizce altyazılı ve dublajlı anime dizileri arşivi.",
+      "version": "1.0.5",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/kototv.js",
+      "enabled": false,
+      "formats": [
+        "m3u8"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3186,6 +3900,81 @@
       "hasSettings": true
     },
     {
+      "id": "nuvio-tr-hd-anime",
+      "name": "Nuvio TR HD · Anime",
+      "version": "2.0.13",
+      "description": "Anime filmleri ve bölümleri için farklı kalitelerde kaynaklar ve Türkçe/İngilizce altyazılar.",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-anime.js?v=2.0.13",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio-tr-hd-cizgimax",
+      "name": "Nuvio TR HD · CizgiMax",
+      "version": "2.0.13",
+      "description": "Animasyon diziler (anime hariç) için bağımsız CizgiMax taraması: Türkçe dublajlı bölüm MP4 dosyaları ve online izleme. Site yanıt vermezse ana sağlayıcıdaki sonuçlar etkilenmez.",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-cizgimax.js?v=2.0.13",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "hls"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio-tr-hd-extra-anime",
+      "name": "Nuvio TR HD · Ek Anime",
+      "version": "2.0.13",
+      "description": "Anime bölümleri için ek MP4 kaynakları. Mevcut Anime sağlayıcısıyla birlikte kullanılabilir.",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-extra-anime.js?v=2.0.13",
+      "supportedTypes": [
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
       "id": "nuvio-tr-hd-goojara",
       "name": "Nuvio TR HD · Goojara",
       "version": "2.0.13",
@@ -3231,6 +4020,31 @@
       ],
       "formats": [
         "mp4"
+      ],
+      "enabled": true,
+      "hasSettings": true
+    },
+    {
+      "id": "nuvio-tr-hd-fast-online",
+      "name": "Nuvio TR HD · Hızlı İzle",
+      "version": "2.0.13",
+      "description": "Film, dizi ve anime için bağımsız online arama. Ana dosya araması sürerken izleme alternatifleri sunar.",
+      "filename": "https://burhanb3.github.io/nuvio-tr-hd/providers/nuvio-tr-hd-fast-online.js?v=2.0.13",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "desktop"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "formats": [
+        "hls"
       ],
       "enabled": true,
       "hasSettings": true
@@ -3288,6 +4102,26 @@
       "enabled": true,
       "formats": [
         "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "openanime",
+      "name": "OpenAnime",
+      "description": "4K dahil Türkçe altyazılı anime arşivi.",
+      "version": "1.0.8",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/openanime.js",
+      "enabled": true,
+      "formats": [
         "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
@@ -3517,6 +4351,48 @@
       ]
     },
     {
+      "id": "seicode",
+      "name": "SeiCode",
+      "description": "SeiCode (seicode.net / next.seicode.net) TauVideo, OK.ru, Sibnet, VidMoly ve MP4Upload Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie",
+        "anime"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/seicode.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "hls",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=seicode.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_seicode",
+          "name": "SeiCode — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "selcukflix",
       "name": "SelcukFlix",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -3597,6 +4473,26 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sezonlukdizi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "shonen",
+      "name": "Shonen",
+      "description": "Japonca anime arşivi (altyazılı ve orijinal ses).",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/shonen.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -3771,20 +4667,62 @@
     {
       "id": "sinewix",
       "name": "SineWix",
-      "description": "Türkçe dublaj ve altyazılı film ve diziler. SineWix üzerinden stream sağlar.",
+      "description": "Türkçe film, dizi ve anime - 5000+ HD içerik, Türkçe altyazılı, anime arşivi",
       "version": "1.0.0",
-      "author": "nuvio: Wekmed",
+      "author": "kerimmkirac",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/Wekmed/nuvio/refs/heads/main/providers/sinewix.js",
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/sinewix.js",
       "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX=w240-h480",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "sonanime",
+      "name": "SonAnime",
+      "description": "SonAnime (sonanime.com) üzerinden Türkçe altyazılı doğrudan 1080p-360p MP4 anime arşivi.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://falsisdev.github.io/anthology/providers/sonanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=sonanime.com&sz=128",
       "contentLanguage": [
         "tr"
       ],
-      "limited": false,
-      "disabledPlatforms": []
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_sonanime",
+          "name": "SonAnime — Popüler Animeler",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
     },
     {
       "id": "startv",
@@ -3816,6 +4754,26 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/streamingunity.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "superfilmizle",
+      "name": "Superfilmizle",
+      "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
+      "version": "1.0.5",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/superfilmizle.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -3858,6 +4816,26 @@
       "enabled": true,
       "formats": [
         "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "toruko",
+      "name": "Toruko",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.31",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/toruko.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "logo": "https://bigbullapp.github.io/assets/logo.png",
       "contentLanguage": [
@@ -3939,6 +4917,47 @@
       "logo": "https://www.google.com/s2/favicons?domain=tung.download&sz=128"
     },
     {
+      "id": "turkanimetv",
+      "name": "TurkAnimeTV",
+      "description": "Türkçe altyazılı anime arşivi.",
+      "version": "1.0.30",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkanimetv.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "turkcecizgi",
+      "name": "TurkceCizgi",
+      "description": "Türkçe dublajlı çizgi film ve çizgi dizi arşivi.",
+      "version": "1.0.30",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkcecizgi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "turkcedizi",
       "name": "TurkceDizi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
@@ -3949,6 +4968,27 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkcedizi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "turkanimelist",
+      "name": "TürkAnimeList",
+      "description": "Türkçe altyazılı anime arşivi; bölüm akışları site HLS sunucusu ve yedek MP4 ile.",
+      "version": "1.0.4",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkanimelist.js",
       "enabled": true,
       "formats": [
         "m3u8",
