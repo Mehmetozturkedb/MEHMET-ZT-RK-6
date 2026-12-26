@@ -638,7 +638,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyafanatikleri.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -1098,7 +1098,7 @@
       ]
     },
     {
-      "id": "dexterpw",
+      "id": "dexterpw_2",
       "name": "Dexter.pw",
       "version": "1.5.0",
       "filename": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/providers/dexterpw.js",
@@ -1210,7 +1210,7 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "dizibal",
+      "id": "dizibal_2",
       "name": "Dizibal",
       "description": "Türkçe dublaj/altyazılı film, dizi ve anime kaynağı — dizibal.org",
       "version": "1.4.0",
@@ -1254,7 +1254,7 @@
       ]
     },
     {
-      "id": "dizibox",
+      "id": "dizibox_2",
       "name": "Dizibox",
       "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
       "version": "1.0.51",
@@ -1263,6 +1263,26 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizibox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "diziboxizle_2",
+      "name": "DiziboxIzle",
+      "description": "Türkçe altyazılı yabancı dizi arşivi.",
+      "version": "1.0.32",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/diziboxizle.js",
       "enabled": true,
       "formats": [
         "m3u8",
@@ -1468,7 +1488,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizigecesi.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -1570,7 +1590,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizikutusu.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -1610,7 +1630,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizilife.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -2026,7 +2046,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dramadizilerim.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -2167,7 +2187,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmcibaba.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -2197,7 +2217,7 @@
       ]
     },
     {
-      "id": "filmekseni",
+      "id": "filmekseni_2",
       "name": "FilmEkseni",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
       "version": "1.0.32",
@@ -2436,7 +2456,7 @@
       ]
     },
     {
-      "id": "filmmakinesi",
+      "id": "filmmakinesi_2",
       "name": "FilmMakinesi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
       "version": "1.0.42",
@@ -2539,6 +2559,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "filmekseni_3",
+      "name": "Film Ekseni",
+      "description": "Türkçe film ve diziler - filmekseni.cc",
+      "version": "1.0.0",
+      "author": "",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Wekmed/nuvio/refs/heads/main/providers/filmekseni.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://filmekseni.cc/favicon.ico",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "fullfilmizlede",
       "name": "FullFilmizlede",
       "description": "Türkçe dublaj ve altyazılı full HD film arşivi.",
@@ -2560,7 +2601,46 @@
     },
     {
       "id": "fullhdfilm",
+      "name": "FullHDFilm",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.32",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/fullhdfilm.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "fullhdfilmizlesene",
       "name": "FullHDFilmizlesene",
+      "description": "Türkçe dublaj ve altyazılı film arşivi.",
+      "version": "1.0.45",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/fullhdfilmizlesene.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "fullhdfilm_2",
+      "name": "FullHDFilmizlesene [2]",
       "description": "Türkçe dublaj/altyazılı film kaynağı — fullhdfilmizlesene.now",
       "version": "1.4.1",
       "author": "turkish-nuvio",
@@ -2580,25 +2660,6 @@
       "disabledPlatforms": [],
       "supportsExternalPlayer": true,
       "hasSettings": true
-    },
-    {
-      "id": "fullhdfilmizlesene",
-      "name": "FullHDFilmizlesene [2]",
-      "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.45",
-      "author": "bigbull",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/fullhdfilmizlesene.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "https://bigbullapp.github.io/assets/logo.png",
-      "contentLanguage": [
-        "tr"
-      ]
     },
     {
       "id": "fullhdfilmorg",
@@ -2785,6 +2846,28 @@
       ]
     },
     {
+      "id": "hdfilmcehennemi_3",
+      "name": "HDFilmCehennemi-v2",
+      "description": "Türkçe dublaj ve altyazılı full HD film ve diziler. hdfilmcehennemi üzerinden stream sağlar.",
+      "version": "1.0.0",
+      "author": "V1R",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/v1rtech/v1rtvbox/master/Nuvio/addons/providers/hdfilmcehennemi-v2.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": []
+    },
+    {
       "id": "hdfilmdelisi",
       "name": "HDFilmDelisi",
       "description": "HDFilmDelisi film ve dizi arşivi; Vixolity Çift Ses / TR Dublaj & Altyazı 1080p HLS akışları.",
@@ -2957,7 +3040,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdkore.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "mp4",
         "m3u8"
@@ -3306,7 +3389,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/kototv.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -3457,7 +3540,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/lookmovie.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -3600,7 +3683,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/refs/heads/main/providers/MoOnCrOwNFilmM3U.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "mp4",
         "mkv",
@@ -4240,7 +4323,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/p720pizle.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -4413,6 +4496,26 @@
       ]
     },
     {
+      "id": "setfilmizle_2",
+      "name": "SetFilmIzle",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.46",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/setfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "setfilmizle",
       "name": "SetFilmİzle",
       "description": "SetFilmİzle (setfilmizle.ltd) 1080p FastPlay HLS film ve yabancı dizi arşivi.",
@@ -4553,7 +4656,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sinecini.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "mp4",
         "m3u8"
@@ -4843,6 +4946,26 @@
       ]
     },
     {
+      "id": "trdiziizle_2",
+      "name": "TrDiziIzle",
+      "description": "Yerli dizi arşivi.",
+      "version": "1.0.32",
+      "author": "bigbull",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/trdiziizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "author": "falsisdev",
       "version": "1.8.45",
       "enabled": true,
@@ -5109,7 +5232,7 @@
         "movie",
         "tv"
       ],
-      "enabled": false,
+      "enabled": true,
       "hasSettings": true,
       "formats": [
         "mp4",
@@ -5226,7 +5349,7 @@
         "movie",
         "tv"
       ],
-      "enabled": false,
+      "enabled": true,
       "hasSettings": false,
       "formats": [
         "m3u8"
@@ -5336,6 +5459,26 @@
         "en"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "yabancidizi_2",
+      "name": "Yabancidizi",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.34",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/yabancidizi.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
     },
     {
       "id": "yenikaynak",
@@ -5461,7 +5604,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/youtubedizifilm.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "mp4"
       ],
@@ -5499,7 +5642,7 @@
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/zdizi.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -5617,7 +5760,7 @@
         "movie",
         "tv"
       ],
-      "enabled": false,
+      "enabled": true,
       "hasSettings": false,
       "formats": [
         "mkv",
@@ -5642,7 +5785,7 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/movie4.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -5651,6 +5794,477 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "dexterpw",
+      "name": "!DexterPW",
+      "logo": "https://www.google.com/s2/favicons?domain=dexter.pw&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/dexterpw.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure-movies",
+          "name": "Macera Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation-movies",
+          "name": "Animasyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy-movies",
+          "name": "Komedi Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime-movies",
+          "name": "Suç Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary-movies",
+          "name": "Belgeseller",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama-movies",
+          "name": "Dram Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "family-movies",
+          "name": "Aile Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy-movies",
+          "name": "Fantastik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history-movies",
+          "name": "Tarih Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror-movies",
+          "name": "Korku Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "music-movies",
+          "name": "Müzik Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery-movies",
+          "name": "Gizem Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance-movies",
+          "name": "Romantik Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction-movies",
+          "name": "Bilim Kurgu Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "tv-movies",
+          "name": "TV Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller-movies",
+          "name": "Gerilim Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war-movies",
+          "name": "Savaş Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western-movies",
+          "name": "Western Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top10-series",
+          "name": "Top 10 Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "action-adventure-series",
+          "name": "Aksiyon ve Macera Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "drama-series",
+          "name": "Dram Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "comedy-series",
+          "name": "Komedi Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "top-rated-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "crime-series",
+          "name": "Suç Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "mystery-series",
+          "name": "Gizem Dizileri",
+          "type": "series",
+          "supportsPagination": false
+        },
+        {
+          "id": "all-series",
+          "name": "Tüm Diziler",
+          "type": "series",
+          "supportsPagination": false
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizibal",
+      "name": "!DiziBal",
+      "logo": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/dizibal.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-movies",
+          "name": "Aksiyon Filmleri",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action-series",
+          "name": "Aksiyon Dizileri",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizibox",
+      "name": "!DiziBox",
+      "logo": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/dizibox.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": false,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "aile",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "aksiyon",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animasyon",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "belgesel",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "bilimkurgu",
+          "name": "Bilimkurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "biyografi",
+          "name": "Biyografi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "dram",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantastik",
+          "name": "Fantastik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gerilim",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "gizem",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "komedi",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "korku",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "macera",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "romantik",
+          "name": "Romantik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "savas",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "suc",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "tarih",
+          "name": "Tarih",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "diziyou_2",
+      "name": "!DiziYou",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/diziyou.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "family",
+          "name": "Aile",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantazi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "political",
+          "name": "Politik",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Vahşi Batı",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
     },
     {
       "id": "webdramaturkey",
@@ -5738,6 +6352,26 @@
       ]
     },
     {
+      "id": "webteizle_2",
+      "name": "WebteIzle",
+      "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
+      "version": "1.0.40",
+      "author": "bigbull",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/webteizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://bigbullapp.github.io/assets/logo.png",
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "webteizle",
       "name": "Webteİzle",
       "description": "Webteİzle film arşivi; Türkçe Dublaj ve Altyazılı VidMoly / Ok.ru / Sibnet 1080p akışları.",
@@ -5758,6 +6392,304 @@
         "tr"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmekseni",
+      "name": "!FilmEkseni",
+      "logo": "https://www.google.com/s2/favicons?domain=filmekseni.vip&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/filmekseni.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "movies",
+          "name": "Son Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "series",
+          "name": "Son Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "thriller",
+          "name": "Gerilim",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-movies",
+          "name": "Yüksek Puanlı Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "top-series",
+          "name": "Yüksek Puanlı Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmmakinesi",
+      "name": "!FilmMakinesi",
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/filmmakinesi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "catalogs": [
+        {
+          "id": "latest-movies",
+          "name": "Son Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "must-watch",
+          "name": "Ölmeden İzle",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "adventure",
+          "name": "Macera",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "documentary",
+          "name": "Belgesel",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantastik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Polisiye Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "mystery",
+          "name": "Gizem",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "latest-series",
+          "name": "Son Diziler",
+          "type": "series",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hdfilmcehennemi_2",
+      "name": "!HDFilmCehennemi",
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+      "version": "0.1.0",
+      "filename": "https://raw.githubusercontent.com/manitux-app/nuvio-plugins/refs/heads/main/providers/hdfilmcehennemi.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportsStreams": true,
+      "supportsSearch": true,
+      "supportsComments": true,
+      "catalogs": [
+        {
+          "id": "new-movies",
+          "name": "Yeni Eklenen Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "new-series",
+          "name": "Yeni Eklenen Diziler",
+          "type": "series",
+          "supportsPagination": true
+        },
+        {
+          "id": "recommended",
+          "name": "Tavsiye Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "imdb7",
+          "name": "IMDb 7+ Filmler",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "action",
+          "name": "Aksiyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "science-fiction",
+          "name": "Bilim Kurgu",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "animation",
+          "name": "Animasyon",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "comedy",
+          "name": "Komedi",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "horror",
+          "name": "Korku",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "drama",
+          "name": "Dram",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "romance",
+          "name": "Romantik",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "war",
+          "name": "Savaş",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "sports",
+          "name": "Spor",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "crime",
+          "name": "Suç",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "history",
+          "name": "Tarih",
+          "type": "movie",
+          "supportsPagination": true
+        },
+        {
+          "id": "western",
+          "name": "Western",
+          "type": "movie",
+          "supportsPagination": true
+        }
+      ],
+      "enabled": true
     },
     {
       "id": "rarefilm",
@@ -5852,7 +6784,8 @@
           "type": "movie",
           "supportsPagination": true
         }
-      ]
+      ],
+      "enabled": true
     }
   ]
 }
