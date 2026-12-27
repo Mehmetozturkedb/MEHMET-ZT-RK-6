@@ -1092,7 +1092,7 @@
       "id": "cizgimax",
       "name": "Cizgimax",
       "description": "Türkçe çizgi film, anime ve dizi arşivi.",
-      "version": "1.0.36",
+      "version": "1.0.37",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -4519,7 +4519,7 @@
       "id": "liderfilm",
       "name": "LiderFilm [2]",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
